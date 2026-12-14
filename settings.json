@@ -1,0 +1,68 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions": [],
+    "alwaysShowTabs": false,
+    "defaultProfile": "{a1a82f37-de16-44e7-97b3-fec4f2ee656f}",
+    "keybindings": [],
+    "newTabMenu":
+    [
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles":
+    {
+        "defaults":
+        {
+            "antialiasingMode": "grayscale",
+            "background": "#000000",
+            "closeOnExit": "always",
+            "font":
+            {
+                "face": "Cascadia Mono",
+                "size": 6,
+                "weight": "bold"
+            },
+            "foreground": "#FFFFFF",
+            "historySize": 0,
+            "opacity": 100,
+            "padding": "0",
+            "scrollbarState": "hidden",
+            "useAcrylic": false
+        },
+        "list":
+        [
+            {
+                "commandline": "powershell.exe -NoLogo -NoProfile",
+                "guid": "{a1a82f37-de16-44e7-97b3-fec4f2ee656f}",
+                "name": "Seraph"
+            },
+            {
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell"
+            },
+            {
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt"
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": false,
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure"
+            }
+        ]
+    },
+    "schemes": [],
+    "showTabsInTitlebar": false,
+    "showTerminalTitleInTitlebar": false,
+    "theme": "dark",
+    "themes": [],
+    "warning.confirmCloseAllTabs": false
+}
+
+
+

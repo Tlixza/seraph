@@ -1,0 +1,14 @@
+/build/
+/runtime/
+/Seraph.exe
+/.venv/
+__pycache__/
+*.bin
+*.lib
+*.obj
+*.pdb
+*.pyc
+*.mp4
+/session.txt
+/.ruff_cache/
+
